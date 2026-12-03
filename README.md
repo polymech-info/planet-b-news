@@ -2,7 +2,7 @@
 
 Fictional news from a parallel universe. Real events are discovered, then rewritten as original dispatches. Astro only presents the files.
 
-`tanit-cli` must be on `PATH`. Model presets live in `config/models.json`.
+`tanit-cli` must be on `PATH`, and `pm-lang` must be built (`packages/polymech-lang`, `npm run build:cpp`). The article and its picture, narration, and clip are `templates/article.md` and `templates/broadcast.md`. `pm-lang` runs those pages. Discovery, selection, and review still call the loopback agent at `PM_LANG_TANIT_URL` (default `http://127.0.0.1:8097`). Model names for the templates live in the template front matter.
 
 ```bash
 npm install

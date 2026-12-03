@@ -2,8 +2,9 @@ import { spawn } from 'node:child_process';
 import { access } from 'node:fs/promises';
 import { constants } from 'node:fs';
 import { createHash } from 'node:crypto';
-import { fromRoot, readJson, readText, writeAtomic } from './storage.mjs';
-import { extractJson, parseCliJson } from './text.mjs';
+import { fromRoot, readJson, readText } from './storage.mjs';
+import { extractJson } from './text.mjs';
+import { completeChat, ensureTanitServer } from './tanit-serve.mjs';
 
 let binPromise;
 
@@ -66,19 +67,9 @@ export function runTanit(args, { timeoutMs = 180000, cwd = fromRoot() } = {}) {
   }));
 }
 
-function taskArgs(task, models) {
-  const spec = models.tasks?.[task] || {};
-  const args = [];
-  if (spec.preset) args.push('--preset', spec.preset);
-  if (spec.router) args.push('--router', spec.router);
-  if (spec.model) args.push('--model', spec.model);
-  return { spec, args };
-}
-
 export async function askTanit(task, instruction, input) {
   const models = await loadModels();
-  const { args: modelArgs } = taskArgs(task, models);
-  const promptPath = fromRoot('data', 'cache', `${task}-${Date.now()}.md`);
+  const spec = models.tasks?.[task] || {};
   const prompt = [
     instruction.trim(),
     '',
@@ -87,32 +78,16 @@ export async function askTanit(task, instruction, input) {
     '',
     'Return one JSON object and nothing else.',
   ].join('\n');
-  await writeAtomic(promptPath, prompt);
-  const systemPrompt = fromRoot('prompts', promptFile(task));
-  const at = (file) => `@${file.replace(/\\/g, '/')}`;
-  const args = [
-    '--log-level', 'error',
-    'llm', 'agent',
-    '--no-tools',
-    '--no-planner',
-    '--no-mcp',
-    '--no-skills',
-    '--single-turn',
-    '--consent-ui', 'auto-deny',
-    '--streaming', 'off',
-    '--type', 'completion',
-    '--json',
-    '--max-iter', '1',
-    ...modelArgs,
-    '--system-prompt', at(systemPrompt),
-    '--prompt', at(promptPath),
-  ];
-  const { stdout } = await runTanit(args, { timeoutMs: models.timeoutsMs?.agent || 180000 });
-  const envelope = parseCliJson(stdout);
-  if (!envelope.ok) {
-    throw new Error(envelope.error || `${task} agent returned ok=false`);
-  }
-  return extractJson(envelope.final_text);
+  const server = await ensureTanitServer(await tanitBin());
+  const text = await completeChat({
+    url: server.url,
+    key: server.key,
+    model: spec.model || spec.preset,
+    system: await readText(fromRoot('prompts', promptFile(task))),
+    user: prompt,
+    timeoutMs: models.timeoutsMs?.agent || 180000,
+  });
+  return extractJson(text);
 }
 
 function promptFile(task) {
