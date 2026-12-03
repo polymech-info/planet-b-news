@@ -1,0 +1,53 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Broadcast from '../../components/Broadcast.astro';
+
+export async function getStaticPaths() {
+  const news = await getCollection('news');
+  return news.map((entry) => ({
+    params: { slug: entry.id },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+const base = import.meta.env.BASE_URL;
+const still = entry.data.image ? `${base}${entry.data.image.replace(/^\//, '')}` : undefined;
+const when = entry.data.date.toLocaleDateString('en-GB', {
+  day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC',
+});
+const description = `Fictional news. ${entry.data.excerpt || entry.data.subtitle || entry.data.title}`;
+---
+<Base title={`${entry.data.title} — Elsewhere`} description={description} image={still}>
+  <article class="article">
+    <p class="kicker">{entry.data.category} · {when} · fiction</p>
+    <h2>{entry.data.title}</h2>
+    {entry.data.subtitle && <p class="deck">{entry.data.subtitle}</p>}
+    {still && (
+      <figure>
+        <img src={still} alt="" />
+        <figcaption>Original illustration for this fictional dispatch. Not a photograph of the inspiring event.</figcaption>
+      </figure>
+    )}
+    <Broadcast
+      title={entry.data.title}
+      image={entry.data.image}
+      audio={entry.data.audio}
+      video={entry.data.video}
+    />
+    <div class="prose">
+      <Content />
+    </div>
+    <section class="sources">
+      <h2>Inspired by our timeline</h2>
+      <p>These references describe events in our world. They do not verify the fictional account above.</p>
+      <ul>
+        {entry.data.sources.map((source) => (
+          <li><a href={source.url}>{source.publisher}</a></li>
+        ))}
+      </ul>
+    </section>
+  </article>
+</Base>

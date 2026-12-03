@@ -1,0 +1,39 @@
+{
+  "id": "evt-abf5de6f80",
+  "category": "science",
+  "eventDate": "2026-12-03",
+  "title": "Curiosity images sedimentary layers in Martian buttes",
+  "entities": [
+    "NASA",
+    "Curiosity",
+    "Mars",
+    "Mast Camera (Mastcam)",
+    "Tolhuaca",
+    "Mars Science Laboratory",
+    "Mount Sharp Ascent Route"
+  ],
+  "topics": [
+    "Mars exploration",
+    "Sedimentary geology",
+    "Rover imaging"
+  ],
+  "facts": [
+    "Curiosity used Mastcam to photograph sedimentary layers in the Tolhuaca butte on Nov. 17, 2026, during Sol 5077 of the Mars Science Laboratory mission.",
+    "The rover captured a 360-degree panorama of the buttes and valley ahead and two mosaics of Tolhuaca under different lighting conditions.",
+    "Individual sedimentary layers can be traced for hundreds of meters around the valley and across the planned Mount Sharp Ascent Route.",
+    "The mission team plans to investigate the layers as Curiosity drives over them.",
+    "The blog suggests that the layers may preserve traces of ancient deserts."
+  ],
+  "sources": [
+    {
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/",
+      "publishedAt": "2026-12-03T07:12:31.000Z"
+    }
+  ],
+  "confidence": "high",
+  "status": "researched",
+  "sensitive": false,
+  "extractionQuality": "feed",
+  "privateSnippet": "Curiosity Navigation Curiosity Home Mission Overview Where is Curiosity? Mission Updates Science Overview Instruments Highlights Exploration Goals News and Features Multimedia Curiosity Raw Images Images Videos Audio Mosaics More Resources Mars Missions Mars Perseverance Rover Mars Curiosity Rover Mars Reconnaissance Orbiter Mars Odyssey More Mars Missions Mars Home 2 min read Curiosity Blog, Sols 5077-5083: Investigating the Layers NASA’s Mars rover Curiosity acquired this image using its Mast Camera (Mastcam), showing an example of the beautiful sedimentary layering in the Tolhuaca butte. This layering extends for hundreds of meters across the planned traverse ahead. Curiosity captured the image on Nov. 17, 2026 — Sol 5077, or Martian day 5,077 of the Mars Science Laboratory mission — at 18:33:31 UTC. NASA/JPL-Caltech/MSSS Written by Amelie Roberts, Research Scientist at Johns Hopkins University Earth planning date: Friday, Nov. 19, 2026 This week, Curiosity dedicated a large portion of its dedicated science time to image these beautifully striped buttes towering hundreds of meters above the rover. Our observations included a 360-degree Mastcam panorama providing broader context of the buttes and valley ahead, alongside two mosaics of the layered butte “Tolhuaca,” under different lighting conditions. These buttes are made up of distinct sedimentary layers (such as the layering in Tolhuaca pictured above). Each of these layers was created by sediment moving across the crater floor billions of years ago, preserving tiny slivers of what might once have been huge deserts. Individual layers can be traced for hundreds of meters around the valley and across our projected Mount Sharp Ascent Route. We plan to visit and investigate these layers as we drive over them in the mont…"
+}

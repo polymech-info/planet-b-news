@@ -1,0 +1,40 @@
+{
+  "id": "evt-8b8a78f34e",
+  "category": "science",
+  "eventDate": "2026-12-03",
+  "title": "Curiosity mission update for sols 5084–5090",
+  "entities": [
+    "NASA",
+    "Curiosity",
+    "Mars",
+    "Mars Science Laboratory",
+    "Left Navigation Camera",
+    "Nazca",
+    "Time magazine"
+  ],
+  "topics": [
+    "Mars exploration",
+    "rover mission planning",
+    "geology",
+    "mission milestones"
+  ],
+  "facts": [
+    "The blog announces a Thanksgiving-period science plan for Curiosity covering sols 5084–5090, but the excerpt does not detail the planned activities.",
+    "On Nov. 22, 2026 (sol 5082), Curiosity used its Left Navigation Camera to photograph rocky bedrock surrounded by sand at its workspace.",
+    "The mission team reported that Curiosity reached the boxwork unit and completed a campaign there that included four drill targets.",
+    "Curiosity drilled its 49th hole at a target named Nazca, surpassed 1 kilometer in elevation gain, and reached its 5,000th sol on Mars.",
+    "Time magazine named Curiosity to its Best Inventions Hall of Fame."
+  ],
+  "sources": [
+    {
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
+      "publishedAt": "2026-12-03T07:56:43.000Z"
+    }
+  ],
+  "confidence": "high",
+  "status": "researched",
+  "sensitive": false,
+  "extractionQuality": "feed",
+  "privateSnippet": "Curiosity Navigation Curiosity Home Mission Overview Where is Curiosity? Mission Updates Science Overview Instruments Highlights Exploration Goals News and Features Multimedia Curiosity Raw Images Images Videos Audio Mosaics More Resources Mars Missions Mars Perseverance Rover Mars Curiosity Rover Mars Reconnaissance Orbiter Mars Odyssey More Mars Missions Mars Home 3 min read Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science NASA’s Mars rover Curiosity acquired this image using its Left Navigation Camera, showing our current workspace, with rocky bedrock surrounded by sand. Curiosity captured the image on Nov. 22, 2026 — Sol 5082, or Martian day 5,082 of the Mars Science Laboratory mission — at 21:32:16 UTC. NASA/JPL-Caltech Written by Catherine O’Connell-Cooper, Research Scientist, APXS Strategic Planner and Payload Uplink/Downlink Lead, University New Brunswick, NB, Canada Earth planning date: Monday, Nov. 23, 2026 This Thursday, our American colleagues will celebrate Thanksgiving, a chance to stop, relax with friends and family, and to give thanks for the year so far. The MSL team certainly has a lot to be thankful for this year. We reached the boxwork unit ( imaged here in this stunning 360-degree mosaic ), a goal which has been on our mission wish list since before even launching, and completed a very successful campaign, including four drill targets. We drilled our 49 th hole at “Nazca” (check out the images of all 49 drill holes here ), climbed past the 1-kilometer elevation gain mark (about 0.62 miles), and celebrated our 5000th sol of the mission . Curiosity was even named in Time magazine’s “Best Inventions Hall of Fame ” — the top 25 groundbreaking inventions of the past quarter century. In addition, the MSL research team has…"
+}

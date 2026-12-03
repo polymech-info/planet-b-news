@@ -148,6 +148,11 @@ vite.config.ts.timestamp-*
 # Astro generated types
 .astro/
 
+# Pipeline scratch. Published Markdown and public media stay.
+data/cache/
+data/private/
+data/run.lock
+
 # Turbo Repo (https://turborepo.dev/)
 .turbo
 

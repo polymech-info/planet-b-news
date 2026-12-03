@@ -1,0 +1,1 @@
+Editorial illustration for a printed newspaper from a parallel, slightly kinder civilization. Warm gouache and ink, timeless, a little nostalgic, one clever visual idea, ordinary people or familiar objects, no lettering, no logos, no watermarks, no photorealistic depiction of real public figures or political events.

@@ -1,0 +1,75 @@
+[
+  {
+    "id": "bbc-world",
+    "name": "BBC World",
+    "type": "rss",
+    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+    "category": "world",
+    "mode": "discovery",
+    "enabled": false,
+    "note": "Disabled until commercial feed terms are reviewed."
+  },
+  {
+    "id": "ars-technica",
+    "name": "Ars Technica",
+    "type": "rss",
+    "url": "https://feeds.arstechnica.com/arstechnica/index",
+    "category": "technology",
+    "mode": "discovery",
+    "enabled": false
+  },
+  {
+    "id": "variety",
+    "name": "Variety",
+    "type": "rss",
+    "url": "https://variety.com/feed/",
+    "category": "entertainment",
+    "mode": "discovery",
+    "enabled": false
+  },
+  {
+    "id": "gdelt",
+    "name": "GDELT",
+    "type": "api",
+    "category": "world",
+    "mode": "discovery",
+    "enabled": true,
+    "query": "(technology OR climate OR science OR culture) sourcelang:eng",
+    "timespan": "24h",
+    "maxRecords": 25
+  },
+  {
+    "id": "eu-commission",
+    "name": "European Commission",
+    "type": "web",
+    "url": "https://ec.europa.eu/commission/presscorner/home/en",
+    "category": "politics",
+    "mode": "extract",
+    "rights": "CC-BY-4.0, subject to item-level exceptions",
+    "enabled": false,
+    "note": "Homepage is not an article feed. Enable once a press-corner RSS URL is confirmed."
+  },
+  {
+    "id": "nasa-breaking",
+    "name": "NASA",
+    "type": "rss",
+    "url": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
+    "category": "science",
+    "mode": "extract",
+    "rights": "United States government work. Confirm item-level exceptions before reuse of media.",
+    "enabled": true,
+    "language": "en",
+    "weight": 2
+  },
+  {
+    "id": "hn-frontpage",
+    "name": "Hacker News",
+    "type": "rss",
+    "url": "https://hnrss.org/frontpage",
+    "category": "technology",
+    "mode": "discovery",
+    "enabled": true,
+    "language": "en",
+    "note": "Titles and links only. Do not extract linked third-party articles."
+  }
+]

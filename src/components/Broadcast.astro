@@ -1,0 +1,37 @@
+---
+interface Props {
+  title: string;
+  image?: string;
+  audio?: string;
+  video?: string;
+}
+
+const { title, image, audio, video } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const src = (path?: string) => (path ? `${base}${path.replace(/^\//, '')}` : undefined);
+const still = src(image);
+const narration = src(audio);
+const motion = src(video);
+---
+{(narration || motion) && (
+  <section class="broadcast" aria-label="Broadcast">
+    {narration && (
+      <div>
+        <h2>Radio Elsewhere</h2>
+        <audio controls preload="metadata" src={narration}>
+          <a href={narration}>Listen to the dispatch</a>
+        </audio>
+        <p>A short reading of this fictional dispatch.</p>
+      </div>
+    )}
+    {motion && (
+      <div>
+        <h2>Moving picture</h2>
+        <video controls playsinline preload="metadata" poster={still} src={motion}>
+          <a href={motion}>Watch the illustration move</a>
+        </video>
+        <p>{title}</p>
+      </div>
+    )}
+  </section>
+)}

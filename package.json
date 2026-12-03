@@ -1,0 +1,32 @@
+{
+  "name": "planet-b-news",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Elsewhere — fictional news from a parallel universe, generated with tanit-cli and published as a static Astro site.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "discover": "node scripts/discover.mjs",
+    "run": "node scripts/run.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "from-url": "node scripts/from-url.mjs",
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "verify": "node scripts/verify-dist.mjs"
+  },
+  "dependencies": {
+    "@astrojs/rss": "^4.0.20",
+    "@fontsource/fraunces": "^5.3.0",
+    "@fontsource/newsreader": "^5.3.0",
+    "@mozilla/readability": "^0.6.0",
+    "astro": "^7.4.14",
+    "jsdom": "^29.1.1",
+    "robots-parser": "^3.1.2",
+    "rss-parser": "^3.13.0",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "publication": "Elsewhere",
+  "threshold": 72,
+  "dailyTarget": 16,
+  "defaultFormat": "standard",
+  "formats": {
+    "brief": { "min": 80, "max": 150 },
+    "standard": { "min": 300, "max": 500 },
+    "reportage": { "min": 600, "max": 1200 },
+    "announcement": { "min": 30, "max": 80 }
+  },
+  "weights": {
+    "publicRelevance": 0.25,
+    "creativePotential": 0.3,
+    "novelty": 0.15,
+    "humanWarmth": 0.15,
+    "internalPlausibility": 0.15
+  },
+  "categories": [
+    "world",
+    "politics",
+    "technology",
+    "entertainment",
+    "science",
+    "economy",
+    "society",
+    "culture",
+    "environment",
+    "business"
+  ]
+}

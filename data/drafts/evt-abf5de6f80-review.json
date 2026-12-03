@@ -1,0 +1,20 @@
+{
+  "approved": true,
+  "scores": {
+    "originality": 8,
+    "writing": 9,
+    "warmth": 9,
+    "humor": 4,
+    "internalConsistency": 9
+  },
+  "checks": {
+    "sourceCopying": false,
+    "fabricatedRealPersonQuotes": false,
+    "defamatoryClaims": false,
+    "misleadingHeadline": false,
+    "politicalPropaganda": false,
+    "fictionClearlyIdentified": true,
+    "canonConflict": false
+  },
+  "feedback": []
+}

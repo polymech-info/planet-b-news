@@ -1,0 +1,19 @@
+{
+  "title": "Libraries Lend Mars by the Panel",
+  "subtitle": "Neighbors match the edges of a rover panorama to follow a single rock layer.",
+  "excerpt": "A foldout from the library comes with a neighboring borrower and a line to compare.",
+  "category": "science",
+  "tags": [
+    "Mars",
+    "Curiosity",
+    "libraries",
+    "geology"
+  ],
+  "body": "After Curiosity photographed a rock layer running across a Martian valley, the Bellwether Library printed the panorama in 24 foldout panels. Three neighboring branches now lend sets of their own. Borrowers trace the layer on transparent sleeves, then meet on Saturdays to see whether their lines meet, too.\n\nAt Bellwether’s first session, two traces missed by a thumb’s width. Librarian Mara Venn checked both panels back in with the lines intact. The next borrowers will have two places to start.",
+  "divergence": "Public libraries turn Curiosity’s panorama into a circulating set of maps that neighbors annotate and assemble together.",
+  "fictionalEntities": [
+    "Bellwether Library",
+    "Mara Venn"
+  ],
+  "illustrationPrompt": "On a library table, two pairs of hands slide adjoining foldout photographs of a rust-colored Martian valley together, their pencil traces stopping just shy of alignment, with no visible text."
+}

@@ -1,0 +1,22 @@
+{
+  "approved": false,
+  "scores": {
+    "originality": 8,
+    "writing": 9,
+    "warmth": 8,
+    "humor": 7,
+    "internalConsistency": 9
+  },
+  "checks": {
+    "sourceCopying": false,
+    "fabricatedRealPersonQuotes": false,
+    "defamatoryClaims": false,
+    "misleadingHeadline": false,
+    "politicalPropaganda": false,
+    "fictionClearlyIdentified": false,
+    "canonConflict": false
+  },
+  "feedback": [
+    "Add a reader-facing fiction label. The invented library program fits the assignment, but the piece reads like a factual local-news brief."
+  ]
+}

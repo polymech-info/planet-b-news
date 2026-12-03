@@ -1,0 +1,204 @@
+:root {
+  --paper: #f4efe4;
+  --paper-deep: #e7dfd0;
+  --ink: #1c1915;
+  --faded: #5e564c;
+  --rule: #8d2e2a;
+  --rule-soft: rgba(28, 25, 21, 0.18);
+  --mast: "Fraunces", "Iowan Old Style", Palatino, "Palatino Linotype", serif;
+  --text: "Newsreader", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --sans: "Segoe UI", "Helvetica Neue", sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: var(--text);
+  font-size: 1.125rem;
+  line-height: 1.55;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 12% -10%, rgba(141, 46, 42, 0.08), transparent 32%),
+    linear-gradient(180deg, #f7f3ea 0%, var(--paper) 18%, #efe6d6 100%);
+}
+
+a { color: inherit; }
+
+.sheet {
+  width: min(1120px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding-bottom: 4rem;
+}
+
+.masthead {
+  display: grid;
+  gap: 0.35rem;
+  padding: 1.4rem 0 0.8rem;
+  text-align: center;
+  border-bottom: 3px solid var(--ink);
+}
+
+.masthead .edition {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--rule);
+}
+
+.masthead h1 {
+  margin: 0;
+  font-family: var(--mast);
+  font-weight: 600;
+  font-size: clamp(3.2rem, 8vw, 6.4rem);
+  letter-spacing: 0.14em;
+  line-height: 0.85;
+  text-indent: 0.14em;
+}
+
+.masthead h1 a { text-decoration: none; }
+
+.tagline {
+  margin: 0.2rem 0 0;
+  font-style: italic;
+  color: var(--faded);
+}
+
+.tools {
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+  padding: 0.55rem 0 0.2rem;
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.tools a { text-decoration: none; border-bottom: 1px solid transparent; }
+.tools a:hover { border-bottom-color: var(--rule); }
+
+.fiction {
+  margin: 0.8rem 0 0;
+  padding: 0.45rem 0.7rem;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  text-align: center;
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr;
+  gap: 2rem;
+  margin-top: 1.6rem;
+}
+
+.lead, .card, .article {
+  min-width: 0;
+}
+
+.kicker {
+  margin: 0 0 0.35rem;
+  color: var(--rule);
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+h2, h3 {
+  font-family: var(--mast);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+}
+
+.lead h2 { font-size: clamp(2.2rem, 4vw, 3.4rem); margin: 0 0 0.6rem; }
+.card h3 { font-size: 1.45rem; margin: 0.2rem 0 0.4rem; }
+.stack { display: grid; gap: 1.3rem; }
+.card { padding-top: 0.2rem; border-top: 1px solid var(--rule-soft); }
+.card a, .lead a { text-decoration: none; }
+.card a:hover h3, .lead a:hover h2 { color: var(--rule); }
+
+.deck, .meta, .sources {
+  color: var(--faded);
+}
+
+.deck { font-size: 1.2rem; margin: 0 0 0.8rem; }
+.meta { font-family: var(--sans); font-size: 0.78rem; letter-spacing: 0.04em; }
+
+figure { margin: 0 0 1rem; }
+figure img, video {
+  width: 100%;
+  display: block;
+  background: var(--paper-deep);
+  border: 1px solid var(--rule-soft);
+}
+
+figcaption {
+  margin-top: 0.35rem;
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  color: var(--faded);
+}
+
+.broadcast {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 1rem;
+  margin: 0 0 1.4rem;
+  padding: 0.9rem;
+  background: rgba(255, 252, 246, 0.7);
+  border: 1px solid var(--rule-soft);
+}
+
+.broadcast h2 {
+  margin: 0 0 0.45rem;
+  font-size: 1.15rem;
+}
+
+.broadcast audio, .broadcast video { width: 100%; }
+.broadcast p { margin: 0.35rem 0 0; font-size: 0.95rem; color: var(--faded); }
+
+.prose {
+  max-width: 68ch;
+  font-size: 1.2rem;
+}
+
+.prose > p:first-of-type::first-letter {
+  float: left;
+  padding: 0.35rem 0.45rem 0 0;
+  font-family: var(--mast);
+  font-size: 4.4rem;
+  line-height: 0.75;
+  color: var(--rule);
+}
+
+.prose h2 { font-size: 1.7rem; margin: 1.4rem 0 0.4rem; }
+.prose blockquote {
+  margin: 0 0 1rem;
+  padding-left: 0.8rem;
+  border-left: 3px solid var(--rule);
+  color: var(--faded);
+  font-style: italic;
+}
+
+.sources { margin-top: 2rem; font-size: 0.95rem; }
+.sources ul { padding-left: 1.1rem; }
+.sources a { color: var(--rule); }
+
+.empty { padding: 3rem 0; font-style: italic; }
+
+@media (max-width: 800px) {
+  .grid, .broadcast { grid-template-columns: 1fr; }
+  .masthead h1 { letter-spacing: 0.08em; text-indent: 0.08em; }
+}

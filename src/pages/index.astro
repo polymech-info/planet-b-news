@@ -1,0 +1,44 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+
+const base = import.meta.env.BASE_URL;
+const news = (await getCollection('news')).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+const [lead, ...rest] = news;
+const href = (id: string) => `${base}news/${id}/`;
+const media = (path?: string) => (path ? `${base}${path.replace(/^\//, '')}` : undefined);
+const when = (date: Date) => date.toLocaleDateString('en-GB', {
+  day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC',
+});
+---
+<Base title="Elsewhere — The world, otherwise." description="Fictional news from a parallel universe. Inspired by real events, not a report of them.">
+  {lead ? (
+    <div class="grid">
+      <article class="lead">
+        <p class="kicker">{lead.data.category} · {when(lead.data.date)}</p>
+        {lead.data.image && (
+          <figure>
+            <a href={href(lead.id)}>
+              <img src={media(lead.data.image)} alt="" />
+            </a>
+            <figcaption>Editorial illustration · fictional scene</figcaption>
+          </figure>
+        )}
+        <h2><a href={href(lead.id)}>{lead.data.title}</a></h2>
+        {lead.data.subtitle && <p class="deck">{lead.data.subtitle}</p>}
+        <p class="meta">Fiction{lead.data.audio ? ' · listen' : ''}{lead.data.video ? ' · moving picture' : ''}</p>
+      </article>
+      <div class="stack">
+        {rest.map((story) => (
+          <article class="card">
+            <p class="kicker">{story.data.category}</p>
+            <h3><a href={href(story.id)}>{story.data.title}</a></h3>
+            {story.data.subtitle && <p>{story.data.subtitle}</p>}
+          </article>
+        ))}
+      </div>
+    </div>
+  ) : (
+    <p class="empty">The morning edition has not been set. Run <code>npm run smoke</code> to commission the first dispatch.</p>
+  )}
+</Base>

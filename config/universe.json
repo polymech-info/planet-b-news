@@ -1,0 +1,41 @@
+{
+  "id": "earth-elsewhere",
+  "name": "Elsewhere",
+  "tagline": "The world, otherwise.",
+  "principles": {
+    "technology": "Human capability over human replacement",
+    "economy": "Prosperity includes time and wellbeing",
+    "politics": "Disagreement without dehumanization",
+    "environment": "Restoration is economically valuable",
+    "education": "Curiosity is a lifelong public resource",
+    "culture": "Creative participation over passive consumption"
+  },
+  "institutions": [
+    {
+      "id": "ministry-of-time",
+      "name": "Ministry of Recovered Time",
+      "description": "Measures the time returned to citizens by public policy."
+    },
+    {
+      "id": "bureau-of-unnecessary-complexity",
+      "name": "Bureau of Unnecessary Complexity",
+      "description": "A public institution dedicated to removing unnecessary administration."
+    },
+    {
+      "id": "international-repair-agency",
+      "name": "International Repair Agency",
+      "description": "Coordinates the restoration of objects, infrastructure and occasionally diplomatic relationships."
+    }
+  ],
+  "canon": [
+    {
+      "date": "2026-12-03",
+      "articleId": "earth-elsewhere-20261203-abf5de6f80",
+      "entities": [
+        "Bellwether Library",
+        "Mara Venn"
+      ],
+      "institutions": []
+    }
+  ]
+}
