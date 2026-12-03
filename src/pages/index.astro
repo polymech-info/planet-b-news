@@ -10,12 +10,15 @@ const media = (path?: string) => (path ? `${base}${path.replace(/^\//, '')}` : u
 const when = (date: Date) => date.toLocaleDateString('en-GB', {
   day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC',
 });
+const subjects = (tags: string[] = []) => tags.slice(0, 2).map((tag) => tag.replace(/-/g, ' ')).join(' · ');
 ---
 <Base title="Elsewhere — The world, otherwise." description="Fictional news from a parallel universe. Inspired by real events, not a report of them.">
   {lead ? (
     <div class="grid">
       <article class="lead">
-        <p class="kicker">{lead.data.category} · {when(lead.data.date)}</p>
+        <p class="kicker">{lead.data.category}{subjects(lead.data.tags) ? ` · ${subjects(lead.data.tags)}` : ''} · {when(lead.data.date)}</p>
+        <h2><a href={href(lead.id)}>{lead.data.title}</a></h2>
+        {lead.data.subtitle && <p class="deck">{lead.data.subtitle}</p>}
         {lead.data.image && (
           <figure>
             <a href={href(lead.id)}>
@@ -24,14 +27,12 @@ const when = (date: Date) => date.toLocaleDateString('en-GB', {
             <figcaption>Editorial illustration · fictional scene</figcaption>
           </figure>
         )}
-        <h2><a href={href(lead.id)}>{lead.data.title}</a></h2>
-        {lead.data.subtitle && <p class="deck">{lead.data.subtitle}</p>}
         <p class="meta">Fiction{lead.data.audio ? ' · listen' : ''}{lead.data.video ? ' · moving picture' : ''}</p>
       </article>
       <div class="stack">
         {rest.map((story) => (
           <article class="card">
-            <p class="kicker">{story.data.category}</p>
+            <p class="kicker">{story.data.category}{subjects(story.data.tags) ? ` · ${subjects(story.data.tags)}` : ''}</p>
             <h3><a href={href(story.id)}>{story.data.title}</a></h3>
             {story.data.subtitle && <p>{story.data.subtitle}</p>}
           </article>

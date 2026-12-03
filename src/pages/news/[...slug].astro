@@ -22,7 +22,7 @@ const description = `Fictional news. ${entry.data.excerpt || entry.data.subtitle
 ---
 <Base title={`${entry.data.title} — Elsewhere`} description={description} image={still}>
   <article class="article">
-    <p class="kicker">{entry.data.category} · {when} · fiction</p>
+    <p class="kicker">{entry.data.category}{entry.data.tags.length ? ` · ${entry.data.tags.slice(0, 2).map((tag) => tag.replace(/-/g, ' ')).join(' · ')}` : ''} · {when} · fiction</p>
     <h2>{entry.data.title}</h2>
     {entry.data.subtitle && <p class="deck">{entry.data.subtitle}</p>}
     {still && (

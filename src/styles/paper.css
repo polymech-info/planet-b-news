@@ -122,6 +122,7 @@ h2, h3 {
 }
 
 .lead h2 { font-size: clamp(2.2rem, 4vw, 3.4rem); margin: 0 0 0.6rem; }
+.lead figure img { max-height: 28rem; object-fit: cover; object-position: center; }
 .card h3 { font-size: 1.45rem; margin: 0.2rem 0 0.4rem; }
 .stack { display: grid; gap: 1.3rem; }
 .card { padding-top: 0.2rem; border-top: 1px solid var(--rule-soft); }
